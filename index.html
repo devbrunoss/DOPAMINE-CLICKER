@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dopamine Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">DOPAMINE CLICKER</h1>
+        <div class="score-container">
+            <span class="score">0</span>
+            <span class="score-label">pontos</span>
+        </div>
+        
+        <div class="xp-bar">
+            <div class="xp-progress"></div>
+        </div>
+        
+        <div class="click-area">
+            <button class="click-button">CLIQUE!</button>
+        </div>
+        
+        <div class="messages-container"></div>
+        <div class="effects-container"></div>
+    </div>
+    
+<!-- Adicione isso antes do fechamento do body, após os elementos existentes -->
+
+<!-- Contador CPS -->
+<div class="cps-counter">CPS: <span class="cps-value">0</span></div>
+
+<!-- Modo Frenesi -->
+<div class="frenzy-container">
+    <button class="frenzy-button" disabled>Ativar Modo Frenesi</button>
+    <div class="frenzy-timer"></div>
+    <div class="frenzy-cooldown"></div>
+</div>
+
+<!-- Loja -->
+<div class="shop-container">
+    <h2 class="shop-title">LOJA</h2>
+    <div class="shop-items">
+        <div class="shop-item" data-item="gold">
+            <div class="item-preview gold-skin"></div>
+            <div class="item-info">
+                <span class="item-name">Skin Dourada</span>
+                <span class="item-price">500 pontos</span>
+                <button class="item-buy">Comprar</button>
+                <span class="item-status"></span>
+            </div>
+        </div>
+        <div class="shop-item" data-item="rainbow">
+            <div class="item-preview rainbow-skin"></div>
+            <div class="item-info">
+                <span class="item-name">Skin Arco-íris</span>
+                <span class="item-price">1000 pontos</span>
+                <button class="item-buy">Comprar</button>
+                <span class="item-status"></span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Conquistas -->
+<div class="achievements-container">
+    <h2 class="achievements-title">CONQUISTAS</h2>
+    <div class="achievements-grid">
+        <div class="achievement" data-achievement="100-clicks">
+            <span class="achievement-icon">🏆</span>
+            <span class="achievement-name">100 Cliques</span>
+            <span class="achievement-status">Não conquistado</span>
+        </div>
+        <div class="achievement" data-achievement="500-clicks">
+            <span class="achievement-icon">🥇</span>
+            <span class="achievement-name">500 Cliques</span>
+            <span class="achievement-status">Não conquistado</span>
+        </div>
+        <div class="achievement" data-achievement="1000-clicks">
+            <span class="achievement-icon">🥇🥇</span>
+            <span class="achievement-name">1000 Cliques</span>
+            <span class="achievement-status">Não conquistado</span>
+        </div>
+    </div>
+</div>
+
+<!-- Sistema VIP -->
+<div class="vip-container">
+    <input type="text" class="vip-code" placeholder="Digite o código VIP">
+    <button class="vip-button">Ativar VIP</button>
+    <div class="vip-status"></div>
+</div>
+
+<!-- Novos elementos de áudio (comentados para referência) -->
+<!--
+<audio id="explosion-sound" src="explosion.mp3" preload="auto"></audio>
+<audio id="levelup-sound" src="levelup.mp3" preload="auto"></audio>
+<audio id="fanfare-sound" src="fanfare.mp3" preload="auto"></audio>
+<audio id="vip-sound" src="vip.mp3" preload="auto"></audio>
+-->
+
+
+<!-- Adicione antes do fechamento do body, após os outros elementos -->
+<div class="reset-container">
+    <button class="reset-button">Resetar Progresso</button>
+</div>
+
+
+    <audio id="coin-sound" src="coin.mp3" preload="auto"></audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
